@@ -101,7 +101,7 @@ moc_fild07,162,333,12,12	monster	Yellow Plant	1081,5,360000,180000
 //==================================================
 moc_fild11,0,0	monster	Baby Desert Wolf	1107,137,5000
 moc_fild11,0,0	monster	Condor	1009,137,5000
-moc_fild11,0,0	monster	Scorpion	1001,41,5000
+moc_fild11,0,0	monster	Scorpion	1001,80,5000
 
 //==================================================
 // moc_fild12 - Sograt Desert 

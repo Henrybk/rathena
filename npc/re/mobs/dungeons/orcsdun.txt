@@ -16,7 +16,7 @@
 orcsdun01,0,0	monster	Orc Zombie	1153,80,5000
 orcsdun01,0,0	monster	Familiar	1005,15,5000
 orcsdun01,0,0	monster	Steel Chonchon	1042,10,5000
-orcsdun01,0,0	monster	Orc Skeleton	1152,10,5000
+orcsdun01,0,0	monster	Orc Skeleton	1152,50,5000
 orcsdun01,0,0	monster	Drainliar	1111,5,5000
 orcsdun01,167,133,5,5	monster	Black Mushroom	1084,5,900000,450000
 orcsdun01,67,34,5,5	monster	Black Mushroom	1084,5,900000,450000

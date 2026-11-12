@@ -21,7 +21,7 @@
 pay_dun00,0,0	monster	Zombie	1015,40,5000
 pay_dun00,0,0	monster	Skeleton	1076,35,5000
 pay_dun00,0,0	monster	Familiar	1005,15,5000
-pay_dun00,0,0	monster	Poporing	1031,15,5000
+pay_dun00,0,0	monster	Poporing	1031,30,5000
 pay_dun00,0,0	monster	Red Plant	1078,15,180000,90000
 pay_dun00,140,140,5,5	monster	Black Mushroom	1084,3,360000,180000
 

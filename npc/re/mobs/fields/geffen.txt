@@ -166,9 +166,9 @@ gef_fild09,277,201,5,5	monster	Blue Plant	1079,3,900000,450000
 //==================================================
 // gef_fild10 - Geffen Field
 //==================================================
-gef_fild10,0,0	monster	Orc Warrior	1023,179,5000
-gef_fild10,0,0	monster	Orc Lady	1273,55,5000
-gef_fild10,0,0	monster	Orc Baby	1686,27,5000
+gef_fild10,0,0	monster	Orc Warrior	1023,150,5000
+gef_fild10,0,0	monster	Orc Lady	1273,100,5000
+gef_fild10,0,0	monster	Orc Baby	1686,60,5000
 gef_fild10,0,0,0,0	boss_monster	Orc Lord	1190,1,7200000,600000,0
 gef_fild10,46,350,5,5	monster	Blue Plant	1079,3,900000,450000
 gef_fild10,287,61,5,5	monster	Blue Plant	1079,3,900000,450000
