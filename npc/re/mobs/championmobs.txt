@@ -249,11 +249,11 @@ prt_fild04,0,0	monster	Elusive Ambernite	2905,2,180000
 prt_fild05,0,0	monster	Elusive Hornet	2798,2,180000
 prt_fild06,0,0	monster	Solid Fabre	2835,2,180000
 prt_fild07,0,0	monster	Elusive Rocker	2680,3,180000
-prt_fild08,0,0	monster	Solid Lunatic	2770,1,180000
-prt_fild08,0,0	monster	Poring Ringleader	2696,1,180000
-prt_fild08,0,0	monster	Furious Poring	2697,1,180000
-prt_fild08,0,0	monster	Elusive Poring	2698,1,180000
-prt_fild08,0,0	monster	Swift Poring	2699,1,180000
+//prt_fild08,0,0	monster	Solid Lunatic	2770,1,180000
+//prt_fild08,0,0	monster	Poring Ringleader	2696,1,180000
+//prt_fild08,0,0	monster	Furious Poring	2697,1,180000
+//prt_fild08,0,0	monster	Elusive Poring	2698,1,180000
+//prt_fild08,0,0	monster	Swift Poring	2699,1,180000
 prt_fild09,0,0	monster	Elusive Magnolia	2768,2,180000
 prt_fild10,0,0	monster	Swift Elder Willow	2839,3,180000
 prt_fild11,0,0	monster	Elusive Goblin	2813,3,180000

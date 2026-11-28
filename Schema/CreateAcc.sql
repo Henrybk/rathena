@@ -1,3 +1,8 @@
+-- CONFIGURATION
+SET @start_account = 101;
+SET @end_account = 1000;
+
+-- CREATE ACCOUNTS
 INSERT INTO `ragnarok`.`login`
 (
     `account_id`, `userid`, `user_pass`, `sex`, `email`,
@@ -7,9 +12,14 @@ INSERT INTO `ragnarok`.`login`
     `web_auth_token`, `web_auth_token_enabled`
 )
 WITH RECURSIVE seq(n) AS (
-    SELECT 11
+    SELECT @start_account
+    WHERE @start_account <= @end_account
+
     UNION ALL
-    SELECT n + 1 FROM seq WHERE n < 100
+
+    SELECT n + 1
+    FROM seq
+    WHERE n < @end_account
 )
 SELECT
     2000010 + n,
